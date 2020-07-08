@@ -8,6 +8,7 @@ So far I've implemented and gained good amount of experience on Azure DevOps boa
 
 Next to come is Git branching for features & hotfixes which should start from the (next) Alarm for stepclimbs feature.
 
-Project Retrospection (so far):
-Build and run after small changes to make sure everything works fine so far.
-Each Feature should contain a Refactor backlog as last PBI to clean up.
+## ## Project Retrospection (so far):
+
+* Build and run after small changes to make sure everything works fine so far.
+* Each Feature should contain a Refactor backlog as last PBI to clean up.
